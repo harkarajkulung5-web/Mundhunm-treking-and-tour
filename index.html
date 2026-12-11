@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kulung Trekking Nepal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#17332d;background:#f5f7f3;line-height:1.6}
+header{background:#123d33;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header b{letter-spacing:.5px}button,.btn{background:#e8b65a;color:#182c27;border:0;border-radius:6px;padding:11px 16px;font-weight:bold;text-decoration:none;cursor:pointer}
+.hero{padding:90px 6%;text-align:center;color:white;background:linear-gradient(#08251c88,#08251c99),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85') center/cover}
+h1{font-size:clamp(2.4rem,8vw,4.8rem);line-height:1.05;margin:10px}
+.hero p{max-width:650px;margin:20px auto 28px;font-size:1.1rem}
+section{padding:55px 6%;max-width:1150px;margin:auto}h2{text-align:center;font-size:2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px #0001}.card img{width:100%;height:165px;object-fit:cover}.card div{padding:16px}.card p{color:#586a64}
+.contact{background:#153d35;color:white;text-align:center;max-width:none}.contact p{color:#e0ebe5}
+footer{text-align:center;padding:20px;background:#102c27;color:#dce7e1}
+</style></head>
+<body>
+<header><b>KULUNG TREKKING NEPAL</b><button id="lang">नेपाली</button></header>
+<div class="hero"><p>THAMEL • KATHMANDU • NEPAL</p><h1 data-en="Explore the Himalayas" data-ne="हिमालको अनुभव लिनुहोस्">Explore the Himalayas</h1>
+<p data-en="Discover Nepal's mountain trails and unforgettable adventures with Kulung Trekking Nepal." data-ne="Kulung Trekking Nepal सँग नेपालको हिमाली पदमार्ग र अविस्मरणीय साहसिक यात्राको अनुभव लिनुहोस्।">Discover Nepal's mountain trails and unforgettable adventures with Kulung Trekking Nepal.</p>
+<a class="btn" href="https://wa.me/9779847256919" target="_blank" rel="noopener" data-en="Plan your adventure" data-ne="यात्राको योजना बनाउनुहोस्">Plan your adventure</a></div>
+<section><h2 data-en="Trekking & Climbing" data-ne="ट्रेकिङ र हिमाल आरोहण">Trekking & Climbing</h2><div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"><div><h3>Everest Base Camp</h3><p data-en="Explore the famous Khumbu region." data-ne="प्रसिद्ध खुम्बु क्षेत्रको यात्रा गर्नुहोस्।">Explore the famous Khumbu region.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=800&q=80"><div><h3>Mera Peak</h3><p data-en="Ask us about guided peak climbing." data-ne="गाइडसहितको हिमाल आरोहणबारे सोध्नुहोस्।">Ask us about guided peak climbing.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"><div><h3>Lobuche Peak</h3><p data-en="Discover an adventure in the Everest region." data-ne="एभरेस्ट क्षेत्रमा साहसिक यात्रा गर्नुहोस्।">Discover an adventure in the Everest region.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80"><div><h3>Annapurna Trek</h3><p data-en="Walk through beautiful mountain villages." data-ne="सुन्दर हिमाली गाउँहरू हुँदै पदयात्रा गर्नुहोस्।">Walk through beautiful mountain villages.</p></div></article>
+</div></section>
+<section class="contact"><h2 data-en="Contact & Booking" data-ne="सम्पर्क तथा बुकिङ">Contact & Booking</h2>
+<p><b>Kulung Trekking Nepal</b></p><p>Thamel, Kathmandu, Nepal</p><p>WhatsApp: +977 9847256919</p>
+<a class="btn" href="https://wa.me/9779847256919" target="_blank" rel="noopener" data-en="Message us on WhatsApp" data-ne="WhatsApp मा सन्देश पठाउनुहोस्">Message us on WhatsApp</a></section>
+<footer>© Kulung Trekking Nepal</footer>
+<script>
+let ne=false;document.getElementById('lang').onclick=()=>{ne=!ne;document.documentElement.lang=ne?'ne':'en';document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[ne?'ne':'en']);document.getElementById('lang').textContent=ne?'English':'नेपाली';};
+</script></body></html>
